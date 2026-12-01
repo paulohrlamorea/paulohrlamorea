@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Olá, eu sou o Paulo Henrique Lamórea 👋</h1>
+  <h1>Prazer, Paulo Henrique Lamórea 👋</h1>
   <p>
     <strong>Análise de Dados • Engenharia de Dados • Python</strong>
   </p>
